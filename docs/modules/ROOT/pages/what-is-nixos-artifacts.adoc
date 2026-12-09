@@ -49,6 +49,7 @@ See xref:artifact-definition-example.adoc[Artifact definition example] for a con
 == Supported backends
 
 - xref:latest@nixos-artifacts-agenix:ROOT:index.adoc[Agenix]
+- xref:latest@nixos-artifacts-wire:ROOT:index.adoc[Wire]
 
 NOTE: Have a look at xref:backend-quickstart.adoc[Backend Quickstart], if you want to write your own backend.
 

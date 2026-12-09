@@ -20,6 +20,7 @@ NixOS-artifacts provides an abstraction layer over various secret management
 backends, including:
 
 - [agenix](https://github.com/ryantm/agenix)
+- [wire](https://wire.althaea.zone/)
 - [sops-nix](https://github.com/Mic92/sops-nix) (not yet)
 - [colmena](https://github.com/zhaofengli/colmena) (not yet)
 

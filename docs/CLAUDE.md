@@ -175,6 +175,7 @@ stability.
 The documentation references:
 
 - `nixos-artifacts-agenix` backend documentation (separate Antora component)
+- `nixos-artifacts-wire` backend documentation (separate Antora component)
 - Clan vars documentation (inspiration source)
 - NixOS PR #370444 (related work)
 - agenix-rekey project (inspiration source)
